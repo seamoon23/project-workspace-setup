@@ -106,6 +106,7 @@ project-workspace-setup/
 - [project-md-slim](https://github.com/seamoon23/project-md-slim) — 무거워진 지침 문서(`PROJECT.md` 또는 `CLAUDE.md`)를 핵심 규칙 + 작업유형별 참조 문서(`docs/guide/`)로 분할하는 자매 스킬.
 - [project-artifacts](https://github.com/seamoon23/project-artifacts) — SI 표준 산출물(테이블·컬럼·코드정의서, 프로그램설명서, ERD) 생성/갱신. 산출물은 이 스킬이 만드는 3분할 구조의 `docs/산출물/`에 쌓인다.
 - [project-dev-tomcat](https://github.com/seamoon23/project-dev-tomcat) — 프로젝트별 로컬 Tomcat 인스턴스를 만들고(포트 자동 분리) 빌드·배포·기동·로그를 `tc` 한 명령으로 관리. Windows 전용.
+- [project-stack-guide](https://github.com/seamoon23/project-stack-guide) — 코드·설정을 스캔해 적용 기술 명세와 학습 가이드를 탭형 HTML 한 장으로 생성. 결과물은 이 스킬이 만드는 3분할 구조의 `docs/guide/stack-guide.html`에 놓인다.
 
 ## License
 
